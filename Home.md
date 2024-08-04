@@ -1,5 +1,6 @@
-## [Common]()
+## [Common](Common)
+Common utilites.
 ## [Vec2](Vec2)
 2 dimensional vector.
-## [Angle](https://github.com/NocturnalGamesStudio/TMath/wiki/Angle)
+## [Angle](Angle)
 Angle related functions.
