@@ -1,1 +1,1 @@
-Welcome to the TMath wiki!
+## [Vec2](https://github.com/NocturnalGamesStudio/TMath/wiki/Vec2)
