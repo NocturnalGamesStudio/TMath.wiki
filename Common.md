@@ -3,7 +3,7 @@ PI
 #define PI 3.14159265358979323846
 ```
 
-Tau = PI*2
+TAU (PI*2)
 ```c
 #define TAU PI*2
 ```
