@@ -8,7 +8,7 @@
 ## Macro functions
 ```c
 // MIN and MAX use #ifdef to make sure they're not redefining anything
-// so if you don't want these functions then make sure you define them before including tmath.h or common.h!
+// so if you don't want these functions then make sure you define them before including any tmath headers!
 #define MAX(a, b)
 
 #define MIN(a, b)
